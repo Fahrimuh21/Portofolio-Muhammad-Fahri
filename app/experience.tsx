@@ -1,7 +1,13 @@
 "use client"
 import { useRef } from "react"
+import Image, { type StaticImageData } from "next/image"
 import { motion, useScroll, useSpring } from "framer-motion"
 import FadeDown from "@/components/animations/FadeDown"
+import anforcomImage from "@/assets/experience/anforcom.jpeg"
+import diklatImage from "@/assets/experience/Diklat.jpeg"
+import incorpImage from "@/assets/experience/Incorp.jpeg"
+import mentorBsiImage from "@/assets/experience/MentorBSI.jpeg"
+import mentorOsnImage from "@/assets/experience/MentorOSN.jpeg"
 
 interface ExperienceItem {
   id: number
@@ -10,6 +16,7 @@ interface ExperienceItem {
   date: string
   description: string
   skills: string[]
+  image?: StaticImageData
 }
 
 const experiences: ExperienceItem[] = [
@@ -20,6 +27,7 @@ const experiences: ExperienceItem[] = [
     date: "Nov 2025 - Nov 2026",
     description: "Providing monthly self-development mentoring, academic progress evaluation, and monitoring the development of each BSI Scholarship awardee.",
     skills: ["Mentoring", "Academic Evaluation", "Leadership"],
+    image: mentorBsiImage,
   },
   {
     id: 2,
@@ -28,6 +36,7 @@ const experiences: ExperienceItem[] = [
     date: "Apr 2026 - Present",
     description: "Coordinating overall event execution, divisions, and committee workflows of Annual Informatic Competition (Anforcom). Managing strategic planning, partnerships, and division coordination to ensure successful competition implementation.",
     skills: ["Strategic Planning", "Event Management", "Partnerships"],
+    image: anforcomImage,
   },
   {
     id: 3,
@@ -36,6 +45,7 @@ const experiences: ExperienceItem[] = [
     date: "Mar 2025 - Present",
     description: "Coordinating Informatics Prestatif Universitas Diponegoro as well as preparation and training for Gemastik/PKM Informatics Diponegoro University.",
     skills: ["Program Coordination", "Gemastik/PKM", "Training"],
+    image: diklatImage,
   },
   {
     id: 4,
@@ -44,6 +54,7 @@ const experiences: ExperienceItem[] = [
     date: "Nov 2023 - Aug 2025",
     description: "Teaching Informatics Olympiad preparation classes for OSN Kabupaten and OSN Provinsi. Developing learning materials, problem sets, and training strategies for competitive programming preparation.",
     skills: ["Competitive Programming", "Algorithms", "Teaching"],
+    image: mentorOsnImage,
   },
   {
     id: 5,
@@ -60,6 +71,7 @@ const experiences: ExperienceItem[] = [
     date: "Nov 2022 - Apr 2023",
     description: "Developed web application features using Bootstrap, Tailwind CSS, and React.js. Implemented responsive user interfaces and improved user interaction experience.",
     skills: ["React.js", "Tailwind CSS", "Bootstrap", "Responsive UI"],
+    image: incorpImage,
   },
 ]
 
@@ -100,8 +112,17 @@ export default function Experience() {
 
               {/* Right Column: Details */}
               <div className="md:col-span-3 flex flex-col">
-                <h4 className="text-2xl font-bold text-text-primary tracking-tight mb-1 group-hover/item:text-text-primary transition-colors">{exp.role}</h4>
-                <h5 className="text-sm font-bold text-text-secondary tracking-wide uppercase mb-6">{exp.company}</h5>
+                <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-5 mb-6">
+                  <div>
+                    <h4 className="text-2xl font-bold text-text-primary tracking-tight mb-1 group-hover/item:text-text-primary transition-colors">{exp.role}</h4>
+                    <h5 className="text-sm font-bold text-text-secondary tracking-wide uppercase">{exp.company}</h5>
+                  </div>
+                  {exp.image && (
+                    <div className="relative w-full sm:w-40 h-40 sm:h-24 shrink-0 overflow-hidden rounded-xl border border-text-secondary/10">
+                      <Image src={exp.image} alt={`${exp.company} experience`} fill sizes="(min-width: 640px) 160px, 100vw" className="object-cover" />
+                    </div>
+                  )}
+                </div>
 
                 <p className="text-base text-text-secondary font-medium leading-relaxed mb-6">{exp.description}</p>
 
