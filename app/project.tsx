@@ -5,6 +5,12 @@ import { motion, AnimatePresence } from "framer-motion"
 import FadeDown from "@/components/animations/FadeDown"
 import FadeUp from "@/components/animations/FadeUp"
 import GlareHover from "@/components/GlareHover"
+import bukaHakImage from "@/assets/projects/BukaHak.png"
+import mindbridgeImage from "@/assets/projects/Mindbridge.jpg"
+import naspiontechImage from "@/assets/projects/Naspiontech.jpeg"
+import reksakaImage from "@/assets/projects/Reksaka.png"
+import ruangKitaImage from "@/assets/projects/RuangKita.jpeg"
+import techLabImage from "@/assets/projects/TechLab.png"
 
 export default function Project() {
   const [isOpen, setIsOpen] = useState<number | null>(null)
@@ -268,7 +274,7 @@ export default function Project() {
 const projectList = [
   {
     index: 0,
-    imagePath: "/images/jadibotwa.jpeg",
+    imagePath: naspiontechImage,
     title: "NaspionTech",
     shortDescription: "IoT-Based Nasogastric Tube Monitoring System featuring a real-time Vue.js dashboard, Node.js RESTful APIs, and HiveMQ (MQTT) integration for clinical decision-making.",
     createdAt: "2026",
@@ -280,62 +286,62 @@ const projectList = [
   },
   {
     index: 1,
-    imagePath: "/images/ryharpanel.jpeg",
+    imagePath: ruangKitaImage,
     title: "Ruang Kita",
     shortDescription: "Facility reservation web application built with Vue.js and Laravel, featuring responsive UI, CSV export, authentication, and comprehensive Eloquent database documentation.",
     createdAt: "2025",
     features: ["Facility Reservation & Availability", "CSV Reporting & Export", "Authentication & Security", "Vue.js & Laravel API Integration"],
     tech: ["Vue.js", "Laravel", "PHP", "RESTful API"],
     githubUrl: "https://github.com/Fahrimuh21/Reservasi-Fasilitas-",
-    liveDemoUrl: "https://github.com/Fahrimuh21/Reservasi-Fasilitas-",
+    liveDemoUrl: "Masih Lokal",
     isPrivateRepo: false,
   },
   {
     index: 2,
-    imagePath: "/images/portofolio.jpeg",
+    imagePath: bukaHakImage,
     title: "BukaHak",
     shortDescription: "AI-Powered Civic Service & Public Benefits Navigation Platform designed with Human-Centered Design (HCD) to simplify citizen access to public services.",
     createdAt: "2026",
     features: ["TanyaHak Consultative Assistance", "CekHak Eligibility Simulation", "SiapBerkas Document Management", "Multi-Pillar B2C/B2B/B2G Architecture"],
     tech: ["Figma", "UI/UX Design", "HCD", "Usability Testing"],
-    githubUrl: "https://github.com/Fahrimuh21",
-    liveDemoUrl: "https://github.com/Fahrimuh21",
+    githubUrl: "Ini UI UX",
+    liveDemoUrl: "https://www.figma.com/proto/A4krNBZjwbBZJ6N0eH1b0E/BukaHak?node-id=158-17704&t=7z0wVDwLg2NhDcEw-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=106%3A2302&show-proto-sidebar=1",
     isPrivateRepo: true,
   },
   {
     index: 3,
-    imagePath: "/images/restapi.jpeg",
-    title: "HigienKu",
-    shortDescription: "AI-Powered Culinary Sanitation Management App tailored for fast-paced culinary SMEs, featuring PindaiKu, HarianKu, and LaporKu.",
+    imagePath: techLabImage,
+    title: "TechLab",
+    shortDescription: "A practical laboratory application built with React Native, Expo, and Firebase, designed for lab assistants, course assistants, and students. Its features include lab and class management, scheduling, attendance tracking, leave/absence requests, notifications, and the handling of penalty fees via Midtrans Sandbox.",
     createdAt: "2026",
-    features: ["PindaiKu, HarianKu & LaporKu AI", "High-Fidelity Figma Wireframes", "Maze Usability Testing", "Human-Centered Design"],
-    tech: ["Figma", "Maze", "UI/UX Design", "HCD"],
-    githubUrl: "https://github.com/Fahrimuh21",
-    liveDemoUrl: "https://github.com/Fahrimuh21",
+    features: ["React Native", "Expo Dev", "MidTrans Sandbox", "FCM push Notification"],
+    tech: ["Firebase", "React Native", "Expo Dev"],
+    githubUrl: "https://github.com/Fahrimuh21/TechLab-Prakticum-Presence",
+    liveDemoUrl: "Masih Lokal",
     isPrivateRepo: true,
   },
   {
     index: 4,
-    imagePath: "/images/jadibotwa.jpeg",
+    imagePath: reksakaImage,
     title: "REKSAKA",
     shortDescription: "AI-Powered Youth & Guardian Companion App designed to reduce cognitive and emotional load for teens and guardians with empathetic, calming interfaces.",
     createdAt: "2026",
     features: ["Peta Diri, Ruang Latih & Cermin Pendamping", "Calming Neutral Color Palette", "Empathetic UX Copywriting", "Iterative Usability Testing"],
     tech: ["Figma", "UI/UX Design", "HCD", "Usability Testing"],
-    githubUrl: "https://github.com/Fahrimuh21",
-    liveDemoUrl: "https://github.com/Fahrimuh21",
+    githubUrl: "Ini UI UX",
+    liveDemoUrl: "https://www.figma.com/proto/z5kyMSYYbb6iCUVwFF1lQV/Reksaka?node-id=182-3926&p=f&t=hvaU16F7jWE7qHjW-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=182%3A3903&show-proto-sidebar=1",
     isPrivateRepo: true,
   },
   {
     index: 5,
-    imagePath: "/images/portofolio.jpeg",
+    imagePath: mindbridgeImage,
     title: "MindBridge",
     shortDescription: "UI/UX application helping children with alexithymia recognize their emotions, validated through Design Thinking, Maze, and System Usability Scale (SUS).",
     createdAt: "2025",
     features: ["Design Thinking Methodology", "Maze & SUS Usability Testing", "Emotion Recognition Flows", "Child-Friendly Interface"],
     tech: ["Figma", "Maze", "SUS", "Design Thinking"],
-    githubUrl: "https://github.com/Fahrimuh21",
-    liveDemoUrl: "https://github.com/Fahrimuh21",
+    githubUrl: "Ini UI UX",
+    liveDemoUrl: "https://www.figma.com/proto/fgNOiADzMZK2zbWJdbMgj9/MindBridge?node-id=86-9&p=f&t=kiBD305abqHoichc-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=285%3A2537&show-proto-sidebar=1",
     isPrivateRepo: true,
   },
 ]
