@@ -74,11 +74,19 @@ export default function Project() {
                       <span className="w-8 h-[2px] bg-text-primary group-hover/btn:w-12 transition-all duration-300"></span>
                     </button>
 
-                    <a href={project.liveDemoUrl} target="_blank" rel="noopener noreferrer" className="p-2 border border-text-secondary/20 rounded-full text-text-secondary hover:text-background hover:bg-text-primary hover:border-text-primary transition-all duration-300">
-                      <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                      </svg>
-                    </a>
+                    {project.isLiveDemoLocal ? (
+                      <button type="button" disabled aria-label={`${project.title} demo is not available yet`} className="p-2 border border-text-secondary/20 rounded-full text-text-secondary opacity-50 cursor-not-allowed">
+                        <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                        </svg>
+                      </button>
+                    ) : (
+                      <a href={project.liveDemoUrl} target="_blank" rel="noopener noreferrer" className="p-2 border border-text-secondary/20 rounded-full text-text-secondary hover:text-background hover:bg-text-primary hover:border-text-primary transition-all duration-300">
+                        <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 002 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                        </svg>
+                      </a>
+                    )}
                   </div>
                 </div>
               </GlareHover>
@@ -123,11 +131,19 @@ export default function Project() {
                           <span className="w-8 h-[2px] bg-text-primary group-hover/btn:w-12 transition-all duration-300"></span>
                         </button>
 
-                        <a href={project.liveDemoUrl} target="_blank" rel="noopener noreferrer" className="p-2 border border-text-secondary/20 rounded-full text-text-secondary hover:text-background hover:bg-text-primary hover:border-text-primary transition-all duration-300">
-                          <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                          </svg>
-                        </a>
+                        {project.isLiveDemoLocal ? (
+                          <button type="button" disabled aria-label={`${project.title} demo is not available yet`} className="p-2 border border-text-secondary/20 rounded-full text-text-secondary opacity-50 cursor-not-allowed">
+                            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                            </svg>
+                          </button>
+                        ) : (
+                          <a href={project.liveDemoUrl} target="_blank" rel="noopener noreferrer" className="p-2 border border-text-secondary/20 rounded-full text-text-secondary hover:text-background hover:bg-text-primary hover:border-text-primary transition-all duration-300">
+                            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 002 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                            </svg>
+                          </a>
+                        )}
                       </div>
                     </div>
                   </GlareHover>
@@ -169,11 +185,19 @@ export default function Project() {
                           <span className="w-8 h-[2px] bg-text-primary group-hover/btn:w-12 transition-all duration-300"></span>
                         </button>
 
-                        <a href={project.liveDemoUrl} target="_blank" rel="noopener noreferrer" className="p-2 border border-text-secondary/20 rounded-full text-text-secondary hover:text-background hover:bg-text-primary hover:border-text-primary transition-all duration-300">
-                          <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                          </svg>
-                        </a>
+                        {project.isLiveDemoLocal ? (
+                          <button type="button" disabled aria-label={`${project.title} demo is not available yet`} className="p-2 border border-text-secondary/20 rounded-full text-text-secondary opacity-50 cursor-not-allowed">
+                            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                            </svg>
+                          </button>
+                        ) : (
+                          <a href={project.liveDemoUrl} target="_blank" rel="noopener noreferrer" className="p-2 border border-text-secondary/20 rounded-full text-text-secondary hover:text-background hover:bg-text-primary hover:border-text-primary transition-all duration-300">
+                            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 002 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                            </svg>
+                          </a>
+                        )}
                       </div>
                     </div>
                   </GlareHover>
@@ -185,7 +209,7 @@ export default function Project() {
 
         <FadeUp>
           <div className="mt-16 flex justify-center w-full px-6">
-            <a href="https://github.com/RyHarJr" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 px-8 py-4 bg-background border border-text-secondary/20 text-text-primary hover:border-text-primary hover:bg-text-primary hover:text-background rounded-xl font-bold tracking-widest text-sm uppercase transition-all duration-300 ease-out group hover:-translate-y-1.5 hover:scale-[1.02] shadow-sm hover:shadow-xl">
+            <a href="https://github.com/Fahrimuh21" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 px-8 py-4 bg-background border border-text-secondary/20 text-text-primary hover:border-text-primary hover:bg-text-primary hover:text-background rounded-xl font-bold tracking-widest text-sm uppercase transition-all duration-300 ease-out group hover:-translate-y-1.5 hover:scale-[1.02] shadow-sm hover:shadow-xl">
               <span>View More Project</span>
               <svg className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
@@ -246,9 +270,18 @@ export default function Project() {
 
                 {/* Modal Footer */}
                 <div className="p-6 border-t border-text-secondary/10 flex flex-col sm:flex-row gap-4 bg-background">
-                  <a href={activeProject.liveDemoUrl} target="_blank" rel="noopener noreferrer" className="flex-1 text-center font-bold text-sm tracking-widest uppercase bg-text-primary text-background py-4 rounded-xl hover:-translate-y-1 transition-transform duration-300">
-                    Live Demo
-                  </a>
+                  {activeProject.isLiveDemoLocal ? (
+                    <button type="button" disabled className="flex-1 flex justify-center items-center gap-2 text-center font-bold text-sm tracking-widest uppercase border-2 border-text-secondary/20 text-text-secondary opacity-50 cursor-not-allowed py-4 rounded-xl">
+                      <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6zm10-10V7a4 4 0 00-8 0v4h8z" />
+                      </svg>
+                      Live Demo
+                    </button>
+                  ) : (
+                    <a href={activeProject.liveDemoUrl} target="_blank" rel="noopener noreferrer" className="flex-1 text-center font-bold text-sm tracking-widest uppercase bg-text-primary text-background py-4 rounded-xl hover:-translate-y-1 transition-transform duration-300">
+                      Live Demo
+                    </a>
+                  )}
                   {activeProject.isPrivateRepo ? (
                     <button disabled className="flex-1 flex justify-center items-center gap-2 text-center font-bold text-sm tracking-widest uppercase border-2 border-text-secondary/20 text-text-secondary opacity-50 cursor-not-allowed py-4 rounded-xl">
                       <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -282,6 +315,7 @@ const projectList = [
     tech: ["Vue.js", "Node.js", "HiveMQ (MQTT)", "RESTful API"],
     githubUrl: "https://github.com/Fahrimuh21",
     liveDemoUrl: "https://naspiontech.com/",
+    isLiveDemoLocal: false,
     isPrivateRepo: false,
   },
   {
@@ -294,6 +328,7 @@ const projectList = [
     tech: ["Vue.js", "Laravel", "PHP", "RESTful API"],
     githubUrl: "https://github.com/Fahrimuh21/Reservasi-Fasilitas-",
     liveDemoUrl: "Masih Lokal",
+    isLiveDemoLocal: true,
     isPrivateRepo: false,
   },
   {
@@ -306,6 +341,7 @@ const projectList = [
     tech: ["Figma", "UI/UX Design", "HCD", "Usability Testing"],
     githubUrl: "Ini UI UX",
     liveDemoUrl: "https://www.figma.com/proto/A4krNBZjwbBZJ6N0eH1b0E/BukaHak?node-id=158-17704&t=7z0wVDwLg2NhDcEw-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=106%3A2302&show-proto-sidebar=1",
+    isLiveDemoLocal: false,
     isPrivateRepo: true,
   },
   {
@@ -318,7 +354,8 @@ const projectList = [
     tech: ["Firebase", "React Native", "Expo Dev"],
     githubUrl: "https://github.com/Fahrimuh21/TechLab-Prakticum-Presence",
     liveDemoUrl: "Masih Lokal",
-    isPrivateRepo: true,
+    isLiveDemoLocal: true,
+    isPrivateRepo: false,
   },
   {
     index: 4,
@@ -330,6 +367,7 @@ const projectList = [
     tech: ["Figma", "UI/UX Design", "HCD", "Usability Testing"],
     githubUrl: "Ini UI UX",
     liveDemoUrl: "https://www.figma.com/proto/z5kyMSYYbb6iCUVwFF1lQV/Reksaka?node-id=182-3926&p=f&t=hvaU16F7jWE7qHjW-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=182%3A3903&show-proto-sidebar=1",
+    isLiveDemoLocal: false,
     isPrivateRepo: true,
   },
   {
@@ -342,6 +380,7 @@ const projectList = [
     tech: ["Figma", "Maze", "SUS", "Design Thinking"],
     githubUrl: "Ini UI UX",
     liveDemoUrl: "https://www.figma.com/proto/fgNOiADzMZK2zbWJdbMgj9/MindBridge?node-id=86-9&p=f&t=kiBD305abqHoichc-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=285%3A2537&show-proto-sidebar=1",
+    isLiveDemoLocal: false,
     isPrivateRepo: true,
   },
 ]
