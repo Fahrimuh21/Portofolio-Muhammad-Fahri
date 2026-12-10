@@ -153,6 +153,10 @@ const shortCut = [
     link: "experience",
   },
   {
+    name: "Achievements",
+    link: "achievements",
+  },
+  {
     name: "Projects",
     link: "projects",
   },

@@ -18,7 +18,7 @@ export default function Footer() {
           <a href="https://github.com/Fahrimuh21" target="_blank" rel="noopener noreferrer" className="text-text-secondary hover:text-text-primary transition-colors text-xs font-bold uppercase tracking-widest">
             GitHub
           </a>
-          <a href="https://www.linkedin.com/in/muhammad-fahri/" target="_blank" rel="noopener noreferrer" className="text-text-secondary hover:text-text-primary transition-colors text-xs font-bold uppercase tracking-widest">
+          <a href="https://www.linkedin.com/in/muhammad-fahri-77913a299/" target="_blank" rel="noopener noreferrer" className="text-text-secondary hover:text-text-primary transition-colors text-xs font-bold uppercase tracking-widest">
             LinkedIn
           </a>
           <a href="mailto:fahrimuh775@gmail.com" className="text-text-secondary hover:text-text-primary transition-colors text-xs font-bold uppercase tracking-widest">
