@@ -8,6 +8,7 @@ import diklatImage from "@/assets/experience/Diklat.jpeg"
 import incorpImage from "@/assets/experience/Incorp.jpeg"
 import mentorBsiImage from "@/assets/experience/MentorBSI.jpeg"
 import mentorOsnImage from "@/assets/experience/MentorOSN.jpeg"
+import PrivateTutor from "@/assets/experience/TutorPrivate.jpeg"
 
 interface ExperienceItem {
   id: number
@@ -63,6 +64,7 @@ const experiences: ExperienceItem[] = [
     date: "Nov 2023 - Mar 2024",
     description: "Created teaching materials and practice questions tailored to students' learning needs, conducted learning sessions, and provided academic guidance.",
     skills: ["Curriculum Design", "Academic Guidance"],
+    image: PrivateTutor,
   },
   {
     id: 6,
@@ -108,21 +110,17 @@ export default function Experience() {
               {/* Left Column: Date */}
               <div className="md:col-span-1 pt-1 md:pt-2">
                 <span className="text-xs font-bold tracking-widest text-text-secondary uppercase">{exp.date}</span>
+                {exp.image && (
+                  <div className="relative mt-4 w-full max-w-[220px] md:max-w-none aspect-[4/3] overflow-hidden rounded-xl border border-text-secondary/10">
+                    <Image src={exp.image} alt={`${exp.company} experience`} fill sizes="(min-width: 768px) 25vw, 220px" className="object-cover" />
+                  </div>
+                )}
               </div>
 
               {/* Right Column: Details */}
               <div className="md:col-span-3 flex flex-col">
-                <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-5 mb-6">
-                  <div>
-                    <h4 className="text-2xl font-bold text-text-primary tracking-tight mb-1 group-hover/item:text-text-primary transition-colors">{exp.role}</h4>
-                    <h5 className="text-sm font-bold text-text-secondary tracking-wide uppercase">{exp.company}</h5>
-                  </div>
-                  {exp.image && (
-                    <div className="relative w-full sm:w-40 h-40 sm:h-24 shrink-0 overflow-hidden rounded-xl border border-text-secondary/10">
-                      <Image src={exp.image} alt={`${exp.company} experience`} fill sizes="(min-width: 640px) 160px, 100vw" className="object-cover" />
-                    </div>
-                  )}
-                </div>
+                <h4 className="text-2xl font-bold text-text-primary tracking-tight mb-1 group-hover/item:text-text-primary transition-colors">{exp.role}</h4>
+                <h5 className="text-sm font-bold text-text-secondary tracking-wide uppercase mb-6">{exp.company}</h5>
 
                 <p className="text-base text-text-secondary font-medium leading-relaxed mb-6">{exp.description}</p>
 
