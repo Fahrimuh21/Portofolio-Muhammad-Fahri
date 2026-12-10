@@ -54,9 +54,9 @@ const techCategories = [
     description: "Frameworks and libraries for building responsive, interactive user interfaces.",
     technologies: [
       { name: "React.js", svg: "./icons/react.svg" },
-      { name: "Vue.js", svg: "" },
+      { name: "Vue.js", svg: "./icons/vue.svg" },
       { name: "Tailwind CSS", svg: "./icons/tailwindcss.svg" },
-      { name: "Bootstrap", svg: "" },
+      { name: "Bootstrap", svg: "./icons/bootstrap.svg" },
       { name: "HTML5", svg: "./icons/html.svg" },
       { name: "CSS3", svg: "./icons/css.svg" },
     ],
@@ -66,9 +66,9 @@ const techCategories = [
     description: "Server-side languages, frameworks, and API architectures.",
     technologies: [
       { name: "Go (Golang)", svg: "./icons/go.svg" },
-      { name: "Gin", svg: "" },
+      { name: "Gin", svg: "./icons/gin.svg" },
       { name: "Laravel", svg: "./icons/laravel.svg" },
-      { name: "PHP", svg: "" },
+      { name: "PHP", svg: "./icons/php.svg" },
       { name: "Node.js", svg: "./icons/nodejs.svg" },
     ],
   },
@@ -76,9 +76,9 @@ const techCategories = [
     title: "UI/UX Design",
     description: "Human-Centered Design, prototyping, and usability testing.",
     technologies: [
-      { name: "Figma", svg: "" },
-      { name: "Maze", svg: "" },
-      { name: "HCD & Design Thinking", svg: "" },
+      { name: "Figma", svg: "./icons/figma.svg" },
+      { name: "Maze", svg: "./icons/maze.svg" },
+      { name: "HCD & Design Thinking", svg: "./icons/hcd.svg" },
     ],
   },
   {
@@ -87,8 +87,8 @@ const techCategories = [
     technologies: [
       { name: "Git", svg: "./icons/git.svg" },
       { name: "GitHub", svg: "./icons/github.svg" },
-      { name: "MQTT (HiveMQ)", svg: "" },
-      { name: "RESTful APIs", svg: "" },
+      { name: "MQTT (HiveMQ)", svg: "./icons/mqtt.svg" },
+      { name: "RESTful APIs", svg: "./icons/restapi.svg" },
     ],
   },
 ]
