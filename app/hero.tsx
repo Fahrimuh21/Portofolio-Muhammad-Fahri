@@ -3,13 +3,26 @@ import Image from "next/image"
 import { useEffect, useState, useMemo } from "react"
 import FadeRight from "@/components/animations/FadeRight"
 import FadeLeft from "@/components/animations/FadeLeft"
+import fotoFahri1 from "@/assets/Foto Fahri 1.png"
+import fotoFahri2 from "@/assets/Foto Fahri 2.png"
+
+const profilePhotos = [fotoFahri1, fotoFahri2]
 
 export default function Hero() {
   const [index, setIndex] = useState(0)
   const [subIndex, setSubIndex] = useState(0)
   const [deleting, setDeleting] = useState(false)
+  const [activePhotoIndex, setActivePhotoIndex] = useState(0)
 
   const texts = useMemo(() => ["Back-End Developer", "Web Developer", "UI/UX Designer"], [])
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActivePhotoIndex((currentIndex) => (currentIndex + 1) % profilePhotos.length)
+    }, 4000)
+
+    return () => clearInterval(interval)
+  }, [])
 
   const handleScroll = (id: string) => {
     const section = document.getElementById(id)
@@ -99,8 +112,21 @@ export default function Hero() {
             {/* Subtle aesthetic backdrop instead of neon glow */}
             <div className="absolute inset-0 bg-linear-to-tr from-thirdary to-background rounded-full scale-110 opacity-50 blur-2xl"></div>
 
-            <div className="relative z-10 p-2 bg-background border border-text-secondary/10 rounded-full shadow-2xl group">
-              <Image src="/images/hero.jpg" alt="Muhammad Fahri" width={400} height={400} className="rounded-full object-cover aspect-square floating grayscale hover:grayscale-0 group-hover:grayscale-0 transition-all duration-700 cursor-pointer" priority />
+            <div className="relative z-10 w-full max-w-[400px] aspect-square p-2 bg-background border border-text-secondary/10 rounded-full shadow-2xl group">
+              <div className="relative h-full w-full overflow-hidden rounded-full">
+                {profilePhotos.map((photo, photoIndex) => (
+                  <Image
+                    key={photo.src}
+                    src={photo}
+                    alt={photoIndex === activePhotoIndex ? "Muhammad Fahri" : ""}
+                    aria-hidden={photoIndex !== activePhotoIndex}
+                    width={400}
+                    height={400}
+                    className={`absolute inset-0 h-full w-full rounded-full object-cover floating transition-opacity duration-1000 motion-reduce:transition-none ${photoIndex === activePhotoIndex ? "opacity-100" : "opacity-0"}`}
+                    priority={photoIndex === 0}
+                  />
+                ))}
+              </div>
             </div>
 
             {/* Quick Stats redesigned as floating minimal badges */}
